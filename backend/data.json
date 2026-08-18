@@ -1,0 +1,8 @@
+[
+  { "id": "amaka-oladele", "name": "Amaka Oladele", "occupation": "Product designer", "interests": ["Accessibility", "Community"], "location": "Lagos", "initials": "AO" },
+  { "id": "chidi-okafor", "name": "Chidi Okafor", "occupation": "Software engineer", "interests": ["Open source", "JavaScript"], "location": "Abuja", "initials": "CO" },
+  { "id": "temi-adeyemi", "name": "Temi Adeyemi", "occupation": "Photographer", "interests": ["Street photography", "Film"], "location": "Ibadan", "initials": "TA" },
+  { "id": "david-okon", "name": "David Okon", "occupation": "Operations lead", "interests": ["Startups", "Cycling"], "location": "Port Harcourt", "initials": "DO" },
+  { "id": "zainab-bello", "name": "Zainab Bello", "occupation": "Researcher", "interests": ["Climate", "Data"], "location": "Kano", "initials": "ZB" },
+  { "id": "kunle-bakare", "name": "Kunle Bakare", "occupation": "Community organiser", "interests": ["Music", "Volunteering"], "location": "Lagos", "initials": "KB" }
+]
